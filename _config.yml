@@ -1,0 +1,14 @@
+# GitHub Pages (Jekyll) config: README.md is rendered as the site's home page.
+title: react-native-sequential-modal-manager
+description: A powerful and flexible npm package that ensures only one modal is open at a time in React Native applications, with support for modal queuing, priority management, and automatic sequencing.
+theme: jekyll-theme-cayman
+
+# Keep source code and build output off the site
+exclude:
+  - src/
+  - dist/
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - tsconfig.build.json
